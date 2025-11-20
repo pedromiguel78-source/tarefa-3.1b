@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ANIMALEC</title>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css">
+    <link rel="stylesheet" href="css/animalec.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="js/footer.js"></script>
+    <script src="js/editExperts.js"></script>
+</head>
+
+<body>
+
+    <div class="container-fluid">
+
+        <!-- Barra Navegação -->
+        <div>
+            <nav class="navbar navbar-dark bg-dark navbar-expand-lg">
+                <a href="#" class="navbar-brand ml-5">
+                    <img class="router-link-active" src="imgs/animalec_line.png" title="Página principal do Animalec"
+                        style="width: 250px; height: 50px;">
+                </a>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                    <ul class="navbar-nav ml-auto mr-5">
+                        <li class="nav-item"><a href="#" class="nav-link" target="_self">ANIMAIS</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link" target="_self">QUIZZES</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link" target="_self">CONTACTOS</a></li>
+                        <li class="nav-item"><a href="index.html" class="nav-link" target="_self">ADMIN</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+        <!-- ./Barra Navegação -->
+
+        <section class="page-section">
+
+            <div class="container">
+                <div class="row text-center">
+                    <div class="col">
+                        <h2 class="page-section-heading mt-5">EDITAR ESPECIALISTA</h2>
+                    </div>
+                </div>
+                <div class="row text-center">
+                    <div class="col">
+                        <div class="divider-custom">
+                            <div class="divider-custom-line"></div>
+                            <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
+                            <div class="divider-custom-line"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-2"></div>
+
+                <div class="col">
+                    <form id="formEditarExpert">
+                        <div class="form-group">
+                            <label for="txtName">Nome:</label>
+                            <input type="text" id="txtName" placeholder="escreve nome" required="required" 
+                                class="form-control form-control-lg">
+                        </div>
+                        <div class="form-group">
+                            <label for="sltGrupo">Animal / Tipo:</label>
+                            <select id="sltGrupo" required="required" class="form-control form-control-lg">
+                                <option value="">-- SELECIONA ANIMAL / TIPO --</option>
+                                <option value="Cão / Mamifero">CÃO / MAMÍFERO</option>
+                                <option value="Gato / Mamifero">GATO / MAMÍFERO</option>
+                                <option value="Canário / Ave">CANÁRIO / AVE</option>
+                                <option value="Tartaruga / Anfibio">TARTARUGA / ANFÍBIO</option>
+                                <option value="Iguana / Reptil">IGUANA / RÉPTIL</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="txtData">Data de Criação:</label>
+                            <input type="text" id="txtData" placeholder="escreve data de criação" 
+                                required="required" class="form-control form-control-lg">
+                        </div>
+                        <div class="form-group">
+                            <label for="txtCidade">Cidade:</label>
+                            <input type="text" id="txtCidade" placeholder="escreve cidade" 
+                                class="form-control form-control-lg">
+                        </div>
+                        <button type="submit" class="btn btn-outline-success btn-lg mr-2">
+                            <i class="fas fa-save"></i> GUARDAR
+                        </button>
+                        <a href="experts.html" class="btn btn-outline-danger btn-lg router-link-active">
+                            <i class="fas fa-window-close"></i> CANCELAR
+                        </a>
+                    </form>
+                </div>
+
+                <div class="col-2"></div>
+
+            </div>
+
+        </section>
+
+    </div>
+    <div id="footerContainer"></div>
+</body>
+
+</html>
